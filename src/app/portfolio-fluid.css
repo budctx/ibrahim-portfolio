@@ -231,3 +231,7 @@
 .cvInteriorPage.caseMedia-portrait .caseEvidence { max-inline-size:448px; margin-inline:auto; }
 .cvInteriorPage.caseMedia-portrait .caseEvidence img { inline-size:100%; block-size:auto; }
 .cvInteriorPage.caseMedia-portrait > .cvInteriorFrame > .caseEvidence { margin-block:0 clamp(30px,5vw,70px); }
+
+/* Chapters already reserve the sticky header with scroll-margin. Do not add
+   the legacy document offset a second time to the same anchor destination. */
+html:has(.caseStudy){scroll-padding-top:0}

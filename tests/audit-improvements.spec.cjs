@@ -30,7 +30,8 @@ for (const locale of ['en','ar']) {
         await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
         await page.goto(`${prefix}/work/graphic-design`);
         await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
-        await expect(page.locator('.category-count')).toHaveCount(4);
+        await expect(page.locator('.category-count')).toHaveCount(1);
+        await expect(page.locator('.category-link')).toHaveAttribute('href',prefix+'/work/discord');
         expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
       }
     });
