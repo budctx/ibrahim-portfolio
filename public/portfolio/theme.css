@@ -33,3 +33,8 @@ html[data-theme=light] :is(button,a,input,[tabindex]):focus-visible { outline-co
 .category-count { display:block; margin-top:8px; font-size:12px; font-weight:400; letter-spacing:0; color:var(--portfolio-muted); }
 .category-name { min-inline-size:0; }
 @media(max-width:639px) { .controls .control { min-width:44px; min-height:44px; } }
+/* Opaque face colors keep cube labels readable throughout rotation. */
+.cube-face{background:linear-gradient(140deg,#33465f,#182538);color:#f3f4f5}
+.cube-face svg{stroke:currentColor}
+html[data-theme=light] .cube-face{background:linear-gradient(140deg,#d7e0eb,#9aaec4);color:#17263b;border-color:#72859c}
+html[data-theme=light] .scene-dot::after{background:#f3f4f5;color:#29435b}

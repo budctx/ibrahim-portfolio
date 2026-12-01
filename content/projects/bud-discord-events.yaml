@@ -43,18 +43,24 @@ coverAltEn: BU'D live Arabic event catalog showing Question & Condition, Mini Ga
 coverAltAr: كتالوج فعاليات بُعد الفعلي بالعربية، يعرض سؤال وشرط وميني قيمز وكروت الحظ القادمة.
 gallery:
 - image: /project-media/bud/onboarding.jpg
+  width: 1363
+  height: 936
   altEn: 'How to start dialog: choose an event, prepare it, then host it with the community.'
   altAr: 'نافذة كيف أبدأ: اختر فعاليتك، جهزها، ثم أدرها مع مجتمعك.'
   section: process
   captionEn: 'Public onboarding: choose an activity, prepare it, then host it with the community.'
   captionAr: 'نافذة البدء العامة: اختيار الفعالية، تجهيزها، ثم إدارتها مع المجتمع.'
 - image: /project-media/bud/cards-revealed.jpg
+  width: 1333
+  height: 936
   altEn: Public Question & Condition trial with both cards revealed and the timer at zero.
   altAr: التجربة العامة لسؤال وشرط بعد كشف البطاقتين والمؤقت عند الصفر.
   section: decisions
   captionEn: 'Public Question & Condition trial: revealing both cards starts the timer; the player can retry.'
   captionAr: 'تجربة «سؤال وشرط» العامة: يبدأ المؤقت بعد كشف البطاقتين، مع إمكانية إعادة المحاولة.'
 - image: /project-media/bud/mini-trial.jpg
+  width: 1333
+  height: 936
   altEn: Mini Games public memory trial showing two matched pairs and a completion message.
   altAr: تجربة الذاكرة العامة في ميني قيمز بعد مطابقة الزوجين وظهور رسالة الإكمال.
   section: decisions
@@ -112,3 +118,5 @@ presentations:
 
 coverCaptionEn: The live event catalog, shown in Arabic.
 coverCaptionAr: كتالوج الفعاليات في المنتج الفعلي.
+coverWidth: 1333
+coverHeight: 936

@@ -32,8 +32,8 @@ outcomeEn: 'The tool is deployed. Recorded reviews cover all four scoring catego
 
 
   The lesson was that operational confidence depends on clarity before and after an action. Shorter copy helps when it removes repetition while preserving the consequences of a decision.'
-evidenceNoteAr: لقطة الرصد من نموذج مراجعة مبكر ببيانات اختبار، قبل حذف أسماء المشاركين. تعتمد النسخة الحالية على المعرّف وحده. اختبارات الحفظ والتصحيح المعزولة لا تعني تغيير نتائج الإنتاج.
-evidenceNoteEn: The scoring image is an earlier review prototype with fictional test data, before participant names were removed. The current version uses IDs only. Isolated save/correction tests do not imply production scores were changed.
+evidenceNoteAr: الصور من الواجهة الحالية، شُغّلت محليًا ببيانات اختبار ومعرّفات وهمية. لم تُستخدم بيانات أعضاء فعلية ولم تُحفظ نتائج على الإنتاج.
+evidenceNoteEn: Screenshots show the current interface running locally with mocked data and fictional IDs. No real member data was used and no production scores were saved.
 tools:
 - ChatGPT
 - Codex
@@ -42,12 +42,20 @@ tools:
 - Vercel
 projectUrl: https://sky-marathon-points.vercel.app/
 mediaStyle: wide
-cover: /project-media/sky/scoring-prototype.png
-coverAltAr: نموذج مبكر لرصد نتائج SKY يعرض فئة أسبوعية ومدخلات اختبار ومراجعة النقاط.
-coverAltEn: Earlier SKY scoring prototype with a weekly category, fictional inputs and a point summary.
-coverCaptionAr: نموذج مبكر ببيانات اختبار. تستخدم النسخة الحالية المعرّفات دون أسماء المشاركين.
-coverCaptionEn: Earlier prototype with fictional test data. The current version uses participant IDs without names.
-gallery: []
+cover: /project-media/sky/current-entry.webp
+coverAltAr: واجهة رصد SKY الحالية، تعرض مراكز الفائزين ومعرّفات المشاركين ونقاط كل مركز ببيانات اختبار.
+coverAltEn: Current SKY scoring interface with placement fields, fictional participant IDs and fixed placement points.
+coverCaptionAr: نقاط المراكز بجانب الحقول، والمشاركون في حقل منفصل. لقطة من الواجهة الحالية ببيانات اختبار.
+coverCaptionEn: Placement points sit beside their fields; participants have a separate input. Current interface with test data.
+gallery:
+- image: /project-media/sky/current-review.webp
+  width: 686
+  height: 624
+  section: process
+  altAr: نافذة تأكيد تعرض ثلاثة فائزين ومشاركين ومجموع 25 نقطة قبل الحفظ، ببيانات اختبار.
+  altEn: Confirmation dialog showing three winners, two participants and 25 points before saving, with test data.
+  captionAr: مراجعة العدد والنقاط تسبق تأكيد الحفظ. أُغلقت النافذة بعد التصوير دون حفظ.
+  captionEn: Counts and points are reviewed before confirmation. The dialog was dismissed after capture without saving.
 presentations:
 - section: problem
   layout: statement
@@ -92,8 +100,8 @@ presentations:
     bodyEn: Participant names were removed from entry, display and export to match the operating need. Discord ID is the stable link between results; administrator names remain for accountability.
   - titleAr: الخطأ في موضعه
     titleEn: Put errors where they occur
-    bodyAr: يرتبط التنبيه بالحقل غير الصحيح، وينتقل التركيز إلى أول خطأ. التكرار بين فائز ومشارك يمنع المراجعة، بينما تُستبعد التكرارات داخل قائمة المشاركين مع توضيحها.
-    bodyEn: Feedback attaches to the invalid field and focuses the first error. A winner/participant conflict blocks review; repeats within the participant list are deduplicated with notice.
+    bodyAr: يرتبط التنبيه بالحقل غير الصحيح، وينتقل التركيز إلى أول خطأ. تُستبعد معرّفات الفائزين والتكرارات من قائمة المشاركين قبل احتساب النقاط، حتى لا يحصل العضو على نقاط مشاركة إضافية.
+    bodyEn: Feedback attaches to the invalid field and focuses the first error. Winner IDs and repeated participant IDs are excluded from participation scoring so a winner does not receive extra participation points.
   - titleAr: إنجاز واضح وخطوة تالية
     titleEn: Show completion and the next step
     bodyAr: يعرض نجاح الرصد عدد الأعضاء والنقاط مع إجراء لفتح الترتيب. تختفي رسالة العملية السابقة عند بدء تعديل جديد حتى لا تختلط بنتيجة المسودة الحالية.
@@ -105,5 +113,5 @@ presentations:
   leadAr: ''
   leadEn: ''
   items: []
-coverWidth: 1440
-coverHeight: 1039
+coverWidth: 2880
+coverHeight: 2370

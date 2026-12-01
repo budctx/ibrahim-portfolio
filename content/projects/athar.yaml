@@ -46,7 +46,23 @@ coverAltAr: بطاقة إبراهيم في أثر، تعرض الهوية وال
 coverAltEn: Ibrahim’s ATHAR card with profile, skills, professional links and Save contact.
 coverCaptionAr: البطاقة الفعلية المستخدمة في عرض أثر داخل البورتفوليو.
 coverCaptionEn: The real card used in the portfolio’s existing ATHAR presentation.
-gallery: []
+gallery:
+- image: /project-media/athar/contact-detail.webp
+  width: 448
+  height: 268
+  section: process
+  altAr: تفاصيل البطاقة تعرض الروابط المهنية والسيرة الذاتية وزر حفظ جهة الاتصال.
+  altEn: Card detail showing professional links, CV and Save contact.
+  captionAr: وسائل التواصل وحفظ جهة الاتصال في الجزء الأخير من البطاقة؛ تفصيل من الصورة الأصلية أعلاه.
+  captionEn: Contact destinations and Save contact sit at the end of the card; a detail from the original image above.
+- image: /project-media/athar/identity-detail.webp
+  width: 448
+  height: 170
+  section: decisions
+  altAr: تفاصيل البطاقة تعرض الاسم والمسمى والوصف المختصر والمهارات قبل الروابط.
+  altEn: Card detail showing name, role, short description and skills ahead of links.
+  captionAr: الاسم والمسمى أولًا، ثم الوصف والمهارات قبل اختيار الرابط؛ تفصيل من البطاقة المنشورة سابقًا.
+  captionEn: Name and role lead, followed by description and skills before link selection; a detail from the previously published card.
 presentations:
 - section: problem
   layout: statement
