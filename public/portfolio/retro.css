@@ -13,3 +13,45 @@
 .hero{margin-top:60px;aspect-ratio:1.38}.hero-actions{top:-60px;right:0;gap:8px}.hero-actions button{width:44px;height:44px}.hero-bg span{font-size:clamp(110px,29vw,220px)}.computer{top:12%;left:25%;width:50%;height:59%}.screen h1{font-size:10cqi}.note{font-size:2.25cqi}.key-figma{top:13%;left:9%;width:12%}.key-phone{top:12%;right:9%;width:11%}.key-window{left:17%;top:34%;width:9%}.key-ux{top:57%;right:8%;width:12%}.key-ctrl{width:13%;left:7%;top:52%}.paper{width:21%;left:35%}.sheet{padding:20px 18px;margin-top:20px}.mobile-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}.mobile-nav a{display:grid;place-items:center;text-align:center;min-height:44px;padding:5px 3px;border:1px solid var(--line);border-radius:9px;font-size:12px;font-weight:600;overflow-wrap:anywhere}.mobile-nav a:active{background:#3481ff20}.identity-art{aspect-ratio:1.08;width:min(100%,370px);margin:0 auto 18px}.lanyard{inset:0;width:100%;height:100%}.id-card{top:23%;left:23%;width:53%;height:67%}.clip{top:16%}.flip-hint{bottom:-2%}.profile-grid{gap:18px}.profile-copy{font-size:15px;line-height:1.6}.connect ul{gap:4px}.connect a{font-size:14px;gap:10px}.details-grid{margin-top:28px}.left-column,.right-column{display:contents}.details-grid{display:flex;flex-direction:column;gap:28px}.right-column>section#experience{order:0}.right-column>section#projects{order:1}.left-column>section:nth-child(1){order:2}.left-column>section:nth-child(2){order:3}.left-column>section:nth-child(3){order:4}.details-grid>div>section{border-top:1px solid var(--line);padding-top:22px}.timeline article{grid-template-columns:minmax(72px,.36fr) minmax(0,1fr);gap:10px}.timeline h3{font-size:17px}.timeline p{font-size:14px;line-height:1.55}.projects a{min-height:76px;gap:12px;padding:12px}.projects small{line-height:1.45}.projects .app{width:44px;height:44px;flex-basis:44px}.projects .arrow{padding:3px}.software{gap:12px}.software .app{width:48px;height:48px;flex-basis:48px}.pills span{font-size:13px;padding:7px 12px}.credential-track{grid-template-columns:1fr;text-align:start;gap:18px;padding-top:6px}.credential-track:before{top:12px;bottom:15px;left:6px;width:2px;height:auto;right:auto}.credential-track>div{display:grid;grid-template-columns:14px 1fr;column-gap:12px;row-gap:2px;align-items:start;justify-items:start}.credential-track .dot{grid-row:1/3;margin:2px 0 0}.credential-track small{grid-column:2;font-size:12px}.credential-track strong{font-size:14px}.credentials{border-top:1px solid var(--line);padding-top:22px}html[dir=rtl] .credential-track:before{right:6px;left:auto}
 }
 @media(max-width:380px){.sheet{padding:18px 14px}.mobile-nav{gap:4px}.mobile-nav a{font-size:11px}.connect a{font-size:12px}.timeline article{grid-template-columns:66px minmax(0,1fr)}.timeline time{font-size:12px}.projects a{padding:10px;gap:9px}.projects b{font-size:15px}.projects small{font-size:12px}.hero-actions button{width:44px;height:44px}}
+
+/* Identity assembly: a single normalized artboard, a fixed rig, and independent flip plane. */
+.identity-art{aspect-ratio:auto;width:100%;margin:0;display:grid;gap:10px;justify-items:center;align-self:center;direction:ltr;min-width:0}
+.identity-stage{position:relative;aspect-ratio:520/510;width:100%;isolation:isolate}
+.identity-stage .lanyard{inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.identity-stage .starburst{left:8%;top:23%;width:35%;pointer-events:none}
+.id-rig{position:absolute;left:50%;top:29%;width:50%;aspect-ratio:260/340;transform:translateX(-50%) rotate(7deg);transform-origin:50% 0;z-index:2;container-type:inline-size}
+.id-rig .clip{position:absolute;left:50%;top:-13%;width:18%;height:20%;transform:translateX(-50%);border-radius:12%;background:linear-gradient(100deg,#6d9aeb,#bad4ff 44%,#85b2f8 68%,#467bcf);box-shadow:inset 0 2px #d4e4ff,2px 4px 5px #173c9240;z-index:4;pointer-events:none}
+.id-rig .clip:after{content:'';position:absolute;left:26%;right:26%;bottom:9%;height:14%;border-radius:999px;background:#dceaff;box-shadow:0 1px 2px #13346d70}
+.id-rig .id-card,.id-rig .id-card[aria-pressed=true]{position:absolute;inset:0;width:100%;height:100%;transform:none;transform-style:flat;perspective:900px;transition:none;container-type:normal;border-radius:7%;overflow:visible;cursor:pointer}
+.id-rotator{position:absolute;inset:0;display:block;transform-style:preserve-3d;transition:transform .62s cubic-bezier(.2,.72,.2,1);border-radius:7%;box-shadow:5px 12px 20px #4e2b4830;pointer-events:none}
+.id-card[aria-pressed=true] .id-rotator{transform:rotateY(180deg)}
+.id-rig .id-front,.id-rig .id-back{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:3.2cqi;padding:7.5cqi 8cqi 6.5cqi;border-radius:7%;box-shadow:inset 0 1px 1px #ffffff80,inset 0 -3px 6px #86182433;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.id-rig .id-top{position:relative;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;min-height:13cqi;gap:3cqi}
+.id-rig .id-logo{justify-self:start;align-self:center;font:900 8.5cqi/1 'Outfit',sans-serif;padding:2.5cqi 3cqi;border-radius:2.5cqi;white-space:nowrap}
+.id-slot{justify-self:center;align-self:start;width:10cqi;height:2.8cqi;border-radius:999px;background:#a52431;box-shadow:inset 0 1px 2px #70192380,0 1px #ffffff6b}
+.id-flip-mark{justify-self:end;display:grid;place-items:center;width:11cqi;height:11cqi;border:1px solid #ffffff88;border-radius:3cqi;color:white;background:#ffffff15}
+.id-flip-mark .ico{width:6.8cqi;height:6.8cqi}
+.id-rig .id-portrait{display:grid;place-content:center;justify-items:center;gap:2.4cqi;min-width:0;min-height:0;padding:4cqi;border-radius:5cqi}
+.id-rig .id-portrait>span{font:900 46cqi/.95 'Outfit',sans-serif;transform:rotate(-6deg);letter-spacing:-.04em;padding-inline:1cqi}
+.id-rig .id-portrait small{font-size:4.2cqi;margin:0;line-height:1.2;white-space:nowrap;letter-spacing:.08em}
+.id-name{display:grid;gap:1.1cqi;min-width:0;padding-block:1cqi 1.5cqi}
+.id-rig .id-name strong{font:800 7.2cqi/1.18 'Outfit',sans-serif;letter-spacing:-.018em;white-space:nowrap}
+.id-rig .id-job{font-size:5.6cqi;line-height:1.3;letter-spacing:-.01em}
+.id-rig .id-bottom{display:flex;align-items:center;justify-content:space-between;gap:3cqi;border-top:1px solid #ffffff50;padding-top:3cqi;font-size:3.7cqi;line-height:1.2;letter-spacing:.045em;white-space:nowrap}
+.id-rig .id-back{grid-template-rows:auto minmax(0,1fr) auto}
+.id-back-copy{display:grid;align-content:center;gap:4cqi;min-height:0}
+.id-rig .id-back-copy strong{font:800 15cqi/1.02 'Outfit',sans-serif;letter-spacing:-.04em}
+.id-rig .id-back-copy small{font-size:4.7cqi;letter-spacing:.08em}
+.id-rig .id-back-copy>span{font-size:5.4cqi;line-height:1.5}
+.flip-controls{display:grid;justify-items:center;gap:7px;width:100%;padding:5px 8px 8px}
+.flip-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;min-width:140px;padding:10px 20px;border-radius:999px;background:#2768e9;color:#fff;border:1px solid #1753ce;box-shadow:0 3px 0 #1246b5,0 5px 10px #1645a52b;font-weight:700;touch-action:manipulation}
+.flip-button .ico{width:19px;height:19px}
+.flip-button:active{transform:translateY(2px);box-shadow:0 1px 0 #1246b5}
+.flip-instruction{font-size:12px;line-height:1.4;color:var(--muted);text-align:center}
+.face-indicator{display:flex;gap:5px;align-items:center;justify-content:center}
+.face-indicator i{width:6px;height:6px;border-radius:99px;background:var(--line);transition:width .2s,background .2s}
+.face-indicator i.active{width:17px;background:#3278ff}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(hover:hover) and (pointer:fine){.id-card:hover .id-rotator{transform:rotateY(-7deg) translateZ(6px)}.id-card[aria-pressed=true]:hover .id-rotator{transform:rotateY(173deg) translateZ(6px)}.flip-button:hover{background:#1858db}}
+@media(max-width:720px){.identity-art{width:min(100%,370px);margin:0 auto 8px;gap:2px}.identity-stage{width:100%}.id-rig{width:51%;top:28.5%}.flip-controls{padding-top:0}.flip-instruction{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.id-rotator,.face-indicator i{transition:none!important}.id-card:hover .id-rotator{transform:none}.id-card[aria-pressed=true]:hover .id-rotator{transform:rotateY(180deg)}}

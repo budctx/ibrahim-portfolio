@@ -1,3 +1,5 @@
 # Retro portfolio preview\nUser reference: blue retro computer cover, white rounded resume panel, dotted background, red badge and blue lanyard. All art authored as HTML/CSS/SVG; no generated full-page image, no portrait invented. Profile dates and qualifications follow current published About page. Project links reuse original case studies. English and Arabic toggle; light is default to match reference; dark optional. Separate route /retro/index.html. No production replacement. Browser visual comparison and mobile QA required before acceptance.
 
 Mobile pass: custom consistent inline SVG icons (not external library), 44px controls, cover controls outside illustration, mobile section navigation, reorder experience/work ahead of secondary information, vertical credential timeline and safe gutters. Desktop composition retained. Browser QA not yet confirmed.
+
+Identity alignment pass: normalized 520×510 stage, fixed clip anchored to card rig, independent inner rotation, grid-based faces with proportional spacing and aligned footer. Added visible flip action, two-state indicator and accessible state feedback. Browser visual verification still required.
