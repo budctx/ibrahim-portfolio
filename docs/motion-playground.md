@@ -1,2 +1,5 @@
 # Motion Playground
 Independent static route /motion-lab/ (or /motion-lab/index.html). Five experiments, actual published project media. Motion 12.23.24 spring and opacity, Embla 8.6 rail, Three.js 0.180 WebGL cube, GSAP 3.13 envelope timeline; pinned CDN, graceful CSS/native alternatives. Pointer capture only after horizontal intent, pan-y elsewhere, keyboard buttons, reduced motion, responsive safe gutters. The lanyard is a spring prototype, not Rapier rope simulation; stack is original interaction inspired by Card Swap, not React Bits source. Three.js replaces CSS cube only if WebGL succeeds. No full R3F/Drei/React Bits integration or production dependency change. CDN availability, runtime and mobile testing must be verified before adoption.
+
+## Revision 2
+Default native interactions no longer depend on CDN. Library engines explicitly opt-in via ?engines=1. Fix transform ownership, pointer/click separation, scroll target, cube label direction, envelope timeline final state, stack clamping, cancellation and keyboard focus. Native mode is the stability baseline. Optional engines still require real browser verification.

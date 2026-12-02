@@ -1,0 +1,22 @@
+name: Motion lab QA
+on:
+  push:
+    branches: [design/motion-playground]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node --check public/portfolio/motion-lab.js
+      - run: npx playwright install --with-deps chromium
+      - name: Test native interactions
+        run: |
+          python3 -m http.server 3103 --directory public > /tmp/motion-lab.log 2>&1 &
+          npx playwright test tests/motion-lab.spec.cjs --workers=1 --reporter=line
