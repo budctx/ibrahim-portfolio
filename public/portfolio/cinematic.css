@@ -1,0 +1,47 @@
+/* Cinematic refinement: only the existing four homepage scenes. */
+.scenes{--studio-key:rgba(139,173,222,.19);--studio-fill:rgba(75,103,151,.12);--studio-base:#101216;--studio-mid:#1b2432;--studio-edge:#111419;--studio-shadow:rgba(0,0,0,.46);--studio-rim:rgba(224,236,255,.28);--studio-ease:cubic-bezier(.22,.72,.2,1)}
+html[data-theme=light] .scenes{--studio-key:rgba(122,157,193,.24);--studio-fill:rgba(255,255,255,.7);--studio-base:#e9edf2;--studio-mid:#dce5ee;--studio-edge:#f3f4f6;--studio-shadow:rgba(51,70,96,.20);--studio-rim:rgba(255,255,255,.8)}
+.scenes .scene{isolation:isolate;--key-x:50%;--key-y:38%;background:radial-gradient(ellipse at var(--key-x) var(--key-y),var(--studio-key),transparent 48%),radial-gradient(ellipse at 86% 78%,var(--studio-fill),transparent 54%),linear-gradient(148deg,var(--studio-mid),var(--studio-base) 64%,var(--studio-edge))}
+.scenes .work{--key-x:65%;--key-y:42%}.scenes .about{--key-x:72%;--key-y:43%}.scenes .contact{--key-x:72%;--key-y:55%}
+html[dir=rtl] .scenes :is(.about,.contact){--key-x:28%}
+.scenes .scene:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,transparent 26%,var(--studio-rim) 49%,transparent 72%);opacity:.065}
+.scenes .hero:after{opacity:.027}
+/* Material detail: keep dimensions, hit areas, transforms and text unchanged. */
+.scenes .strap{background:repeating-linear-gradient(0deg,#ffffff12 0 1px,transparent 1px 3px),linear-gradient(90deg,#424b57 0%,#a8b5c5 16%,#e0e6ed 43%,#8795a6 78%,#39424e 100%);box-shadow:2px 0 5px #0004,inset 1px 0 #e5ecf76b}
+.scenes .card{box-shadow:0 28px 48px var(--studio-shadow),0 5px 12px #0003;transition-timing-function:var(--studio-ease)}
+.scenes .face{background:linear-gradient(135deg,#e9f2ff75 0%,#b2c0d533 20%,#6f839b22 52%,#dce8fa48 85%,#f4f8ff9c);border-color:#c5d5e49c;box-shadow:inset 0 0 0 3px #f1f7ff18,inset 0 1px 1px #fff9,inset 0 -1px 1px #96a9bf6b}
+.scenes .face:after{background:linear-gradient(var(--sheen-angle,122deg),transparent 18%,#fff1 30%,#fff5 43%,#fff1 49%,transparent 60%);opacity:var(--sheen-opacity,.42)}
+.scenes .insert{background:linear-gradient(150deg,#fafbfc,#e2e7ed);box-shadow:0 0 0 1px #9caaba70,inset 0 1px #fff}
+.scenes .portrait{background:radial-gradient(ellipse at 26% 16%,#536a88 0,transparent 54%),linear-gradient(145deg,#27384d,#131a24 85%);box-shadow:inset 0 0 0 1px #ffffff25}
+.scenes .monogram{color:#edf1f6;text-shadow:0 1px #fff,0 3px 0 #a0adbf,0 7px 13px #0005}
+.scenes .work .project-card{box-shadow:0 12px 30px var(--studio-shadow),inset 0 1px var(--studio-rim);transition-timing-function:var(--studio-ease)}
+.scenes .work .project-art:after{background:linear-gradient(125deg,#fff2,transparent 28%,transparent 76%,#0001);opacity:.5}
+.scenes .work .project-art img{transition:transform .5s var(--studio-ease)}
+.scenes .cube-face{background:linear-gradient(135deg,#4b607a 0%,#30435c 28%,#23354b 65%,#172436);border-color:#9cacc296;box-shadow:inset 0 1px 1px #ffffff5c,inset 0 -1px #091421aa,inset 0 0 25px #0a172b55;color:#f3f4f5}
+.scenes .cube-right,.scenes .cube-left{background:linear-gradient(145deg,#394c64,#1c2b40 80%)}
+.scenes .cube-top{background:linear-gradient(145deg,#637b97,#3d526b)}
+.scenes .cube-bottom{background:linear-gradient(145deg,#27364a,#101b2c)}
+.scenes .cube-face:before{border-color:#d3e1ff32}
+.scenes .about-cube{transition-timing-function:var(--studio-ease)}
+html[data-theme=light] .scenes .cube-face{background:linear-gradient(135deg,#eff4f8,#d2deea 43%,#a5b8cd);color:#17263b;border-color:#8498ae;box-shadow:inset 0 1px #fff,inset 0 -1px #879ab5,inset 0 0 20px #a6bdd54d}
+html[data-theme=light] .scenes .cube-top{background:linear-gradient(135deg,#f5f8fa,#d7e2ed)}
+html[data-theme=light] .scenes .cube-bottom{background:linear-gradient(135deg,#aabdd0,#8da3bb)}
+.scenes .envelope-back{background:linear-gradient(145deg,#c4d1e1,#8298b5 47%,#637894);box-shadow:0 25px 42px var(--studio-shadow),inset 0 1px #fff8}
+.scenes .envelope-pocket{background:linear-gradient(122deg,#f0f4f9,#bdccdf 47%,#9eafc7)}
+.scenes .envelope-pocket:after{background:linear-gradient(20deg,#a7bad1,#dce5f0 56%,#eef3f8)}
+.scenes .envelope-flap{background:linear-gradient(145deg,#f4f7fb,#c1cfe0 52%,#9fb1c9);filter:drop-shadow(0 1px 1px #4c638b55)}
+.scenes .envelope-letter{background:linear-gradient(145deg,#fff,#e7edf4);box-shadow:0 3px 12px #22344b33}
+.scenes .envelope-seal{background:radial-gradient(circle at 34% 28%,#546b87,#243750 64%,#18263b);box-shadow:0 3px 6px #0005,inset 0 0 0 1px #bacbe055}
+.scenes .envelope,.scenes .envelope-letter,.scenes .envelope-flap{transition-timing-function:var(--studio-ease)}
+/* Unified entrance: no translation/layout overrides; preserve native snapping. */
+.scenes .scene .stage,.scenes .work-body,.scenes .about-body,.scenes .contact-body{transition-timing-function:var(--studio-ease)}
+@media(hover:hover) and (pointer:fine){.scenes .work .project-card:hover{box-shadow:0 16px 35px var(--studio-shadow),inset 0 1px var(--studio-rim)}.scenes .work .project-card:hover .project-art img{transform:scale(1.025)}}
+@media(prefers-reduced-motion:reduce){.scenes .work .project-art img{transition:none;transform:none!important}.scenes .face:after{opacity:.42}}
+/* Only development preview; switches do not cover existing navigation. */
+.cinematic-panel{position:fixed;z-index:50;inset-inline-start:12px;inset-block-end:12px;font:12px/1.5 system-ui,sans-serif;color:var(--portfolio-fg);background:#171d27;border:1px solid #b5c6de55;border-radius:10px;padding:8px 10px;max-width:min(300px,calc(100vw - 24px));box-shadow:0 8px 25px #0004}
+.cinematic-panel summary{cursor:pointer;min-height:36px;display:flex;align-items:center;gap:8px;color:#f3f4f5}
+.cinematic-panel div{display:grid;gap:6px;color:#f3f4f5}
+.cinematic-panel label{display:grid;grid-template-columns:1fr 100px;align-items:center;gap:8px}
+.cinematic-panel input{width:100%;accent-color:#afc7e9}
+.cinematic-panel button{background:#26364d;color:#fff;border:1px solid #b5c6de55;padding:8px;border-radius:6px;cursor:pointer}
+html[data-cinematic=off] .cinematic-panel{background:#171d27;color:#fff}
