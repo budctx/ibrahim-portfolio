@@ -235,3 +235,22 @@
 /* Chapters already reserve the sticky header with scroll-margin. Do not add
    the legacy document offset a second time to the same anchor destination. */
 html:has(.caseStudy){scroll-padding-top:0}
+
+/* Safe edges for all interior article routes, including keyboard focus rings. */
+.cvPage.cvInteriorPage {
+ --fluid-page-gutter:clamp(20px,4.4vw,70px);
+ --interior-left:max(var(--fluid-page-gutter),env(safe-area-inset-left,0px));
+ --interior-right:max(var(--fluid-page-gutter),env(safe-area-inset-right,0px));
+}
+.cvInteriorPage .cvInteriorFrame{
+ inline-size:min(1320px,calc(100% - var(--interior-left) - var(--interior-right)));
+}
+.cvInteriorPage .portfolioHeader{padding-block-start:max(12px,env(safe-area-inset-top,0px));padding-inline:4px}
+.cvInteriorPage .portfolioControls{gap:12px;flex-shrink:0}
+.cvInteriorPage .portfolioNavigation{padding-inline:5px;padding-block:5px}
+.cvInteriorPage .caseContents a{padding-inline:8px}
+.cvInteriorPage .caseEvidence figcaption{padding-inline:4px}
+.cvInteriorPage .projectFooterNav{padding-block-end:max(16px,env(safe-area-inset-bottom,0px));flex-wrap:wrap}
+.cvInteriorPage .projectFooterNav a{padding-inline:16px;gap:10px}
+.cvInteriorPage .caseEvidenceNote summary{padding-inline:8px}
+@media(max-width:520px){.cvInteriorPage .portfolioControls{gap:8px}.cvInteriorPage .portfolioHeader{column-gap:8px}.cvInteriorPage .projectFooterNav a{padding-inline:12px}}

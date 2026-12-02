@@ -1,0 +1,104 @@
+/* Shared safe spacing for the approved homepage and graphic gallery.
+   Preserve full-bleed artwork, scene sizing and native scroll. */
+:root{
+ --safe-left:max(clamp(16px,2.5vw,32px),env(safe-area-inset-left,0px));
+ --safe-right:max(clamp(16px,2.5vw,32px),env(safe-area-inset-right,0px));
+ --safe-top:max(12px,env(safe-area-inset-top,0px));
+ --safe-bottom:max(12px,env(safe-area-inset-bottom,0px));
+ --safe-start:var(--safe-left);--safe-end:var(--safe-right);
+ --safe-content:clamp(16px,2.5vw,24px);
+ --safe-gap:12px;
+}
+html[dir=rtl]{--safe-start:var(--safe-right);--safe-end:var(--safe-left)}
+/* Fixed scene controls: reserve the lane without changing centered artwork. */
+.scene-nav{inset-inline-end:max(12px,env(safe-area-inset-right,0px));gap:4px}
+html[dir=rtl] .scene-nav{inset-inline-end:max(12px,env(safe-area-inset-left,0px))}
+.scene-nav .scene-dot{width:44px;height:44px;min-width:44px;min-height:44px}
+.hero .header{padding-inline-start:max(5%,var(--safe-start));padding-inline-end:max(5%,var(--safe-end));padding-block-start:max(12px,var(--safe-top))}
+.hero .controls{flex-shrink:0;gap:10px}
+.hero .controls .control{width:44px;height:44px;min-width:44px;min-height:44px}
+.hero .wordmark{min-inline-size:0;overflow-wrap:anywhere}
+.scenes :is(.footer,.work-footer,.about-footer,.contact-footer){padding-inline-start:max(7%,var(--safe-start));padding-inline-end:max(7%,var(--safe-end));padding-block-end:max(12px,var(--safe-bottom));gap:12px}
+.scenes :is(.work-header,.about-header,.contact-header){padding-inline-start:max(7%,var(--safe-start));padding-inline-end:max(7%,var(--safe-end));padding-block-start:max(12px,var(--safe-top));gap:12px}
+.scenes :is(.work-header,.about-header,.contact-header)>*{min-inline-size:0}
+.scenes .stage{padding-inline-start:max(7%,var(--safe-left));padding-inline-end:max(7%,var(--safe-right))}
+.scenes :is(.about-body,.contact-body){padding-inline-start:max(9%,var(--safe-start));padding-inline-end:max(9%,var(--safe-end))}
+.scenes .work .project-track{scroll-padding-inline:var(--safe-content)}
+/* Internal content: preserve card and 3D object geometry. */
+.project-meta{padding:16px var(--safe-content);gap:var(--safe-gap)}
+.project-meta>div{min-inline-size:0}
+.project-open{flex-shrink:0}
+.scenes .work .project-meta{padding-inline:var(--safe-content)}
+.scenes .back .insert{padding-inline:18px}
+.scenes .cube-face{gap:clamp(6px,1.4dvh,14px);padding:clamp(8px,1.8dvh,16px)}
+.scenes .cube-face:before{inset:6px}
+.scenes .cube-face svg{flex-shrink:0}
+.scenes .cube-face span{max-inline-size:100%;overflow-wrap:break-word}
+.scenes .cube-skills{inset-inline:6px}
+.scenes .cube-skills li{max-width:48%}
+.scenes .cube-skills span{max-inline-size:100%;white-space:normal;overflow-wrap:break-word}
+.scenes .cube-skills span .skill-tool{flex-shrink:0}
+.scenes .cube-controls{gap:8px;padding-inline:4px}
+.scenes .cube-dot{padding-inline:8px;min-height:44px;overflow-wrap:break-word}
+.scenes .contact-links{gap:12px}
+.scenes .contact-trigger{padding-inline:18px;gap:12px}
+.scenes .carousel-controls{gap:clamp(12px,3vw,24px);padding-inline:var(--safe-content)}
+/* Dialog chrome and content maintain an independent inset from the viewport. */
+.project-modal:not(.gallery-modal),.contact-modal{
+ max-inline-size:calc(100vw - var(--safe-left) - var(--safe-right));
+ max-block-size:calc(100dvh - var(--safe-top) - var(--safe-bottom));
+}
+.project-modal:not(.gallery-modal) .modal-close{margin:16px 16px -60px;top:16px;float:inline-end}
+.modal-copy{padding:clamp(18px,4vw,32px)}
+.modal-copy :is(h2,p){overflow-wrap:anywhere}
+.contact-modal{padding:clamp(20px,5vw,28px)}
+.contact-modal-head{gap:12px}
+.contact-modal h2{min-inline-size:0;overflow-wrap:anywhere}
+.contact-methods{gap:clamp(12px,4vw,20px);flex-wrap:wrap;padding-block:24px 8px}
+.contact-method{flex-shrink:0}
+/* Gallery landing, grids and full-screen dialog. */
+.gallery-shell{width:min(1320px,calc(100% - max(7%,var(--safe-left)) - max(7%,var(--safe-right))));padding-bottom:max(24px,var(--safe-bottom))}
+.gallery-header{padding-block-start:var(--safe-top);gap:16px}
+.gallery-controls{flex-shrink:0;gap:12px}
+.gallery-header .gallery-back{min-inline-size:0;overflow-wrap:anywhere}
+.gallery-landing .category-link{padding-inline:12px}
+.gallery-landing .category-arrow{min-width:44px;min-height:44px}
+.gallery-grid .project-meta{padding-inline:var(--safe-content)}
+.gallery-modal{padding-block-start:calc(84px + env(safe-area-inset-top,0px));padding-inline-start:var(--safe-start);padding-inline-end:var(--safe-end);padding-block-end:max(24px,var(--safe-bottom))}
+.gallery-modal-topbar{inset-inline-start:max(7%,var(--safe-start));inset-inline-end:max(7%,var(--safe-end));top:env(safe-area-inset-top,0px);gap:12px}
+.gallery-modal .modal-copy{padding:var(--safe-content);gap:10px 12px}
+.gallery-modal .modal-actions{gap:10px}
+.gallery-modal #modal-entity{min-inline-size:0;overflow-wrap:anywhere}
+.gallery-modal #modal-entity img{flex-shrink:0}
+.gallery-modal .share-url{max-inline-size:100%;min-inline-size:0}
+@media(max-width:900px) and (min-height:551px),(max-width:639px){
+ /* Keep the visual scene dots inside the viewport while reserving room for their full hit targets. */
+ .scene-nav{inset-inline-end:max(8px,env(safe-area-inset-right,0px));gap:0}
+ html[dir=rtl] .scene-nav{inset-inline-end:max(8px,env(safe-area-inset-left,0px))}
+ .scenes :is(.work-header,.about-header,.contact-header,.about-body,.contact-body){padding-inline-end:max(56px,var(--safe-end))}
+ .hero .stage{padding-inline: max(44px,var(--safe-left)) max(44px,var(--safe-right))}
+ .scenes .work .project-track{padding-inline:max(52px,var(--safe-content));scroll-padding-inline:max(52px,var(--safe-content))}
+ .scenes .cube-skills span{font-size:10px;padding-inline:7px}
+ .scenes .cube-controls{padding-inline:0;gap:6px}
+ .scenes .cube-dot{padding-inline:5px}
+ .scenes .cube-skills{inset-inline:2px}
+}
+@media(max-width:639px) and (max-height:750px){
+ /* Avoid consuming the tight vertical budget with decorative spacing. */
+ .scenes :is(.footer,.work-footer,.about-footer,.contact-footer){padding-block-start:8px}
+ .scenes .cube-face{padding:8px;gap:6px}
+ .scenes .cube-face svg{width:22px;height:22px}
+ .scenes .cube-face:before{inset:4px}
+ .scenes .cube-dot{font-size:10px}
+ .scenes .work .project-meta{padding-block:10px}
+}
+@media(max-height:550px) and (min-width:640px){
+ .scenes :is(.footer,.work-footer,.about-footer,.contact-footer){padding-block-start:8px}
+ .scenes .work .project-meta{padding-block:10px}
+ .hero .header{padding-block-end:8px}
+}
+@media(max-width:400px){
+ .gallery-modal .modal-copy{grid-template-columns:minmax(0,1fr)}
+ .gallery-modal .modal-actions{justify-content:flex-start}
+ .gallery-landing .category-link{padding-inline:8px}
+}

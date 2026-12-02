@@ -1,0 +1,4 @@
+# Safe-spacing pass — 2026-12-02
+Baseline: original main 0d7523696eba67cb67f63a68c022e9a556aa19c1; no cinematic or Studio redesign imported.
+Static inspection identified edge-adjacent mobile scene navigation (0px inset, 32px targets), inconsistent dialog padding, crowded small cube labels, and separate article/gallery gutters. Introduced scoped CSS tokens and responsive edge lanes; preserve 44px targets, 8–12px navigation inset, 16–24px component padding, 20px minimum interior gutter, physical safe-area env values mapped to logical direction. Intentional full-bleed media and hanging strap are exempt. Gallery and case study routes use the existing structure, content and themes.
+Added 16 bilingual/theme/viewport Playwright cases to existing audit configuration. These are authored tests, not evidence of passing runs. Visual review and existing regression checks are release gates. No production merge.
