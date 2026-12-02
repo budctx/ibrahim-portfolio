@@ -3,6 +3,8 @@ const nextConfig: NextConfig = {
  reactStrictMode: true,
  outputFileTracingIncludes: {
   '/projects/*': ['./content/projects/**/*.yaml'],
+  '/lab': ['./content/projects/**/*.yaml', './content/graphic-designs/**/*.yaml'],
+  '/lab/ar': ['./content/projects/**/*.yaml', './content/graphic-designs/**/*.yaml'],
   '/studio': ['./content/projects/**/*.yaml', './content/graphic-designs/**/*.yaml'],
   '/studio/ar': ['./content/projects/**/*.yaml', './content/graphic-designs/**/*.yaml'],
   '/api/work-projects': ['./content/projects/**/*.yaml'],

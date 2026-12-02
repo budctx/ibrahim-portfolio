@@ -1,0 +1,2 @@
+# Interactive Portfolio Lab
+Reference: https://www.marco.fyi/ — actual work and interaction first, minimal copy, monochrome styling. Independent design, no copied assets or code. CMS-published screenshots remain unmodified; workflow controls are explicitly labeled simulations, not functional production products. Routes /lab and /lab/ar, both themes, no production changes. QA required before migration: build, keyboard, mobile, themes, bilingual, media and return links.
